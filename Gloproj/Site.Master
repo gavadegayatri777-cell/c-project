@@ -1,0 +1,206 @@
+﻿<%@ Master Language="VB" AutoEventWireup="true" CodeBehind="Site.master.vb" Inherits="Gloproj.SiteMaster" %>
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Global Impact 2026</title>
+
+    <asp:PlaceHolder runat="server">
+        <%: Scripts.Render("~/bundles/modernizr") %>
+    </asp:PlaceHolder>
+
+    <webopt:bundlereference runat="server" path="~/Content/css" />
+    <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+
+     <%--Boostrap link--%>
+    <link href="boostrap/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="datatable/css/dataTables.dataTables.min.css" rel="stylesheet" />
+    <link href="fontawesome-free/font%20icons/css/all.css" rel="stylesheet" />
+    <link href="macro/EventGrids-free-lite/assets/css/._animate.css" rel="stylesheet" />
+    <link href="macro/EventGrids-free-lite/assets/css/._bootstrap.min.css" rel="stylesheet" />
+    <link href="macro/EventGrids-free-lite/assets/css/._LineIcons.3.0.css" rel="stylesheet" />
+    <link href="macro/EventGrids-free-lite/assets/css/._main.css" rel="stylesheet" />
+    <link href="macro/EventGrids-free-lite/assets/css/._zoombox.min.css" rel="stylesheet" />
+    <link href="macro/EventGrids-free-lite/assets/css/._tiny-slider.css" rel="stylesheet" />
+    
+     <%--js Scripts--%>
+
+    <script src="boostrap/js/bootstrap.bundle.min.js"></script>
+    <script src="boostrap/js/bootstrap.min.js"></script>
+    <script src="boostrap/js/popper.min.js"></script>
+    <script src="datatable/js/dataTables.min.js"></script>
+    <script src="eventgrid/assets/js/count-up.min.js"></script>
+    <script src="eventgrid/assets/js/bootstrap.min.js"></script>
+    <script src="eventgrid/assets/js/glightbox.min.js"></script>
+    <script src="eventgrid/assets/js/main.js"></script>
+    <script src="eventgrid/assets/js/tiny-slider.js"></script>
+    <script src="eventgrid/assets/js/zoombox.min.js"></script>
+    <script src="fontawesome-free/font%20icons/js/all.js"></script>
+    <script src="macro/EventGrids-free-lite/assets/js/._bootstrap.min.js"></script>
+    <script src="macro/EventGrids-free-lite/assets/js/._glightbox.min.js"></script>
+    <script src="macro/EventGrids-free-lite/assets/js/._count-up.min.js"></script>
+    <script src="macro/EventGrids-free-lite/assets/js/._main.js"></script>
+    <script src="macro/EventGrids-free-lite/assets/js/._tiny-slider.js"></script>
+    <script src="macro/EventGrids-free-lite/assets/js/._wow.min.js"></script>
+    <script src="macro/EventGrids-free-lite/assets/js/._zoombox.min.js"></script>
+
+     <%--Framework Scripts--%>
+     <%--Framework Scripts--%>
+
+
+
+    </head>
+<body>
+    <form runat="server">
+        <asp:ScriptManager runat="server">
+            <Scripts>
+                <%--To learn more about bundling scripts in ScriptManager see https://go.microsoft.com/fwlink/?LinkID=301884 --%>
+                <%--Framework Scripts--%>
+                <asp:ScriptReference Name="MsAjaxBundle" />
+                <asp:ScriptReference Name="jquery" />
+                <asp:ScriptReference Name="WebForms.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebForms.js" />
+                <asp:ScriptReference Name="WebUIValidation.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebUIValidation.js" />
+                <asp:ScriptReference Name="MenuStandards.js" Assembly="System.Web" Path="~/Scripts/WebForms/MenuStandards.js" />
+                <asp:ScriptReference Name="GridView.js" Assembly="System.Web" Path="~/Scripts/WebForms/GridView.js" />
+                <asp:ScriptReference Name="DetailsView.js" Assembly="System.Web" Path="~/Scripts/WebForms/DetailsView.js" />
+                <asp:ScriptReference Name="TreeView.js" Assembly="System.Web" Path="~/Scripts/WebForms/TreeView.js" />
+                <asp:ScriptReference Name="WebParts.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebParts.js" />
+                <asp:ScriptReference Name="Focus.js" Assembly="System.Web" Path="~/Scripts/WebForms/Focus.js" />
+                <asp:ScriptReference Name="WebFormsBundle" />
+                <%--Site Scripts--%>
+            </Scripts>
+
+
+        </asp:ScriptManager>
+            
+
+
+    <section class="hero-area" style="
+    position: relative; 
+    background: linear-gradient(45deg, rgba(106, 17, 203, 0.7) 0%, rgba(37, 117, 252, 0.7) 100%), url('images/img6.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-attachment: fixed; 
+    padding: 0; /* Changed to 0 so nav stays at the top */
+    overflow: hidden; 
+    color: white; 
+    display: flex;
+    flex-direction: column; /* Stack nav and content */
+    min-height: 100vh;">
+    
+    <nav class="navbar navbar-expand-lg" style="position: relative; z-index: 10; padding: 20px 0; background: transparent;">
+        <div class="container">
+            <a class="navbar-brand" href="#" style="color: white; font-weight: 900; font-size: 1.5rem; letter-spacing: -1px;">
+                Global<span style="color: #ff007f;">Expo2026</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" style="border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.1);">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto" style="align-items: center;">
+                    <li class="nav-item"><a class="nav-link" href="#" style="color: white; margin: 0 15px; font-weight: 500;">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" style="color: rgba(255,255,255,0.7); margin: 0 15px;">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" style="color: rgba(255,255,255,0.7); margin: 0 15px;">Competition</a></li>
+                    <li class="nav-item">
+                        <a href="#" style="background: rgba(255,255,255,0.15); color: white; padding: 10px 25px; border-radius: 50px; text-decoration: none; border: 1px solid rgba(255,255,255,0.3); backdrop-filter: blur(10px); font-size: 0.9rem; font-weight: 600; transition: 0.3s;">
+                            Login
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <div style="position: absolute; top: 10%; left: -5%; width: 20vw; height: 20vw; background: rgba(255, 255, 255, 0.05); border-radius: 50%; z-index: 1; filter: blur(40px);"></div>
+    <div style="position: absolute; bottom: 5%; right: -5%; width: 30vw; height: 30vw; background: rgba(255, 0, 127, 0.1); border-radius: 50%; z-index: 1; filter: blur(60px);"></div>
+    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, rgba(43, 0, 105, 0.85), rgba(255, 0, 128, 0.4)); z-index: 2;"></div>
+
+    <div class="container" style="position: relative; z-index: 3; flex-grow: 1; display: flex; align-items: center; justify-content: center; text-align: center;">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="hero-content">
+                    <h5 style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); display: inline-flex; align-items: center; padding: 12px 30px; border-radius: 50px; font-size: 0.85rem; margin-bottom: 30px; border: 1px solid rgba(255, 255, 255, 0.3); text-transform: uppercase;">
+                        <span style="color: #ff007f; margin-right: 10px;">📍</span> Hotel Taj, Mumbai, Maharashtra
+                    </h5>
+
+                    <h2 style="font-size: clamp(2rem, 8vw, 4.5rem); font-weight: 900; line-height: 1.1; text-transform: uppercase; margin-bottom: 25px; letter-spacing: -2px; text-shadow: 2px 4px 10px rgba(0,0,0,0.3);">
+                        The Largest <span style="color: #ff007f;">Conference</span> <br> In Asia 2026
+                    </h2>
+
+                    <p style="font-size: clamp(1rem, 2vw, 1.25rem); opacity: 0.9; max-width: 700px; margin: 0 auto 45px auto; line-height: 1.8; font-weight: 300;">
+                        Join thousands of innovators and industry leaders for an unforgettable three-day experience.
+                    </p>
+
+                    <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                       <%-- <a href="#" style="background: #ff007f; color: white; padding: 18px 45px; border-radius: 12px; text-decoration: none; font-weight: 700; box-shadow: 0 15px 30px rgba(255, 0, 127, 0.4);">Buy Ticket Now</a>--%>
+                        <a href="#" style="background: transparent; color: white; padding: 18px 45px; border-radius: 12px; text-decoration: none; font-weight: 700;text-align:center;position: relative;
+                        top: -30px; border: 2px solid rgba(255,255,255,0.5);">Register</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+        <br />
+        <br />
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+
+                    <%-- Full Width Footer --%>
+        <footer style="width: 100%; background-color: #ffffff; padding: 80px 0 30px; border-top: 1px solid #eee;">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="mb-4">
+                            <a href="#" class="text-decoration-none d-flex align-items-center">
+                                <span style="font-size: 1.5rem; font-weight: 800; color: #081828;">Event<span style="color: #ff007f;">Grids</span></span>
+                            </a>
+                        </div>
+                        <p class="text-muted" style="line-height: 1.8;">World’s most influential media, entertainment & technology conference.</p>
+                        <div class="d-flex gap-2 mt-4">
+                            <a href="#" class="btn btn-sm btn-primary"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn btn-sm btn-info text-white"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="btn btn-sm btn-danger"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h6 class="fw-bold mb-4">Quick Links</h6>
+                        <ul class="list-unstyled text-muted lh-lg">
+                            <li>Sponsor</li>
+                            <li>What We Offer</li>
+                            <li>Insights</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h6 class="fw-bold mb-4">Know More</h6>
+                        <ul class="list-unstyled text-muted lh-lg">
+                            <li>About Us</li>
+                            <li>Pricing</li>
+                            <li>Contact Us</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <h6 class="fw-bold mb-4">Newsletter</h6>
+                        <div class="input-group mb-3">
+                            <input type="text" class="form-control" placeholder="Email Address">
+                            <button class="btn" style="background: #3b2cc4; color: white;" type="button">Join</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-5 pt-4 border-top">
+                    <p class="text-muted small">&copy; 2026 Designed and Developed by GrayGrids</p>
+                </div>
+            </div>
+        </footer>
+    </form>
+    </form>
+    <asp:PlaceHolder runat="server">
+        <%: Scripts.Render("~/Scripts/bootstrap.js") %>
+    </asp:PlaceHolder>
+</body>
+</html>
